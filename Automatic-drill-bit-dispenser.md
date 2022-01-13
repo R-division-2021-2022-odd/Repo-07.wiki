@@ -5,11 +5,13 @@
 |------|-----------|-------------|----------------------------|
 |      |Electronics| Mechanical  |                            |     
 |1|Arduino uno | Acrylic sheet|arduino is a microcontroller which can be progrmed|
-|2|Lcd screen | plywood| It is used to display the information of drilling machine|
+|2|Lcd screen | stand| It is used to display the information of drilling machine|
 |3|bluetooth chip |servo motors| To connect the machine with phone|
 |3|ultra sonic sensor|hinges,mettalics rods| To detect the object |
 |4|ir sensor|mettalic plate| To detect the object|
-|5| |drill bits| 
+|5|Rfid module |drill bits| To sense the id card|
+|6|Breadboard||To make connections
+|7|RTC module|
 
 Automatic drill bit dispenser :- The machine is used to sense the id card of the student and provide them a nedded drill bit in the lab
 .
