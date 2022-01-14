@@ -8,7 +8,7 @@ and verify it and provide a drill bits of suitable specifications needed by the 
 |-----|----------|--------|--------------------------------|
 |1|Should be the machine Automatic?| Automatic |Objective|
 |2|The machine should be fixed or portable ?| Portable | Objective|
-|3| What should be the size of the machine?| Dimensions: 2ft*2ft*2ft| constraint|
+|3| What should be the size of the machine?| Dimensions: 2ftx2ftx2ft| constraint|
 |4| How many drill bits it should provide?| minimum 3 types of bits| constraint|
 |5| should the machine should be user friendly ?| yes| objective|
 |6| How much the machine should cost?| Try to make it within 4000|constraint|
