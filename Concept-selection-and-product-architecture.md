@@ -21,7 +21,8 @@
 |Score (-)|..|	22|..|		11|
 |Total	|..|	-12|..|	0|		
 
-
+## Function clustering
+![](![Function_clustering-page0001 jpg](https://user-images.githubusercontent.com/97242407/151509939-640d5846-0a2e-46d5-922e-a1056fec1ff7.jpg))
 						
 						
 # Justification 					
