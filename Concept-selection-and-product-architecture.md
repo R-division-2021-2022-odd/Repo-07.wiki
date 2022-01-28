@@ -9,42 +9,39 @@
 PUGH chart
 
 				
-|Design Objectives| Weights |Design 1|Design 2|Design 3|Design 4|
-|-----------------|---------|--------|--------|--------|--------|
-|Safety|	8|	       --|	Datum|	      +	 |   -|
-|Ease of use|	5|	       ++|	Datum|       -	   | +|
+|Design Objectives| Weights |Design 1|Design 2|Design 3|
+|-----------------|---------|--------|--------|--------|
+|Safety|	8|	       --|	Datum|	      +	 |  
+|Ease of use|	5|	       ++|	Datum|       -	   | 
 |Portability	|4	|0|	Datum	  |   +	|    +|0|
-|user friendly|	3	|      --|	Datum	|    ++	   |  +|
-|Cost	|6	|0	|Datum	 |    -	|     -
-|Score(+)|..	|10|..	|	18|	12|
-|Score (-)|..|	22|..|		11|	14|
-|Total	|..|	-12|..|	0|	7|	-2|
+|user friendly|	3	|      --|	Datum	|    ++	   |  
+|Cost	|6	|0	|Datum	 |    -	|     
+|Score(+)|..	|10|..	|	18|	
+|Score (-)|..|	22|..|		11|
+|Total	|..|	-12|..|	0|		
 
 
 						
 						
-	Task 3 : Justification for the scores given					
-	Design No.	Objective	Score Allocated	Justification for the Score		
-	1	Safety	-16	 foot operated ,spring loaded can cause injury 		
-		Ease of Use	10	operatable with one press from foot		
-		Portability	4	less weight 		
-		Use of Standard Parts	-6	Track an bars are used 		
-		Cost	6	materials are cheaper		
-	2	Safety	0	foot operated ,spring loaded can cause injury		
-		Ease of Use	0	operatable with one press from foot		
-		Portability	0	less weight 		
-		Use of Standard Parts	0	Springs and tracks are used		
-		Cost	0	materials are cheaper		
-	3	Safety	8	covered		
-		Ease of Use	-5	Reloaded by pulling		
-		Portability	4	less weight 		
-		Use of Standard Parts	9	bars,and pulley are used		
-		Cost	-6	using of more materials		
-	4	Safety	-8	Hands are used		
-		Ease of Use	5	one press of the lever		
-		Portability	4	less weight 		
-		Use of Standard Parts	3	lever		
-		Cost	-6	using of lever and track	
+	Justification for the scores given					
+|Design No.|	Objective|	Score| Allocated Justification for the Score |	
+|----------|-------------|-----------|---------------------------------------|
+|1|	Safety|	-16| foot operated ,spring loaded can cause injury |		
+|..|	Ease of Use|10|	operatable with one press from foot|		
+|..|	Portability|4|	less weight| 		
+|..||Use of Standard Parts	|-6|Track an bars are used| 		
+|..|	Cost |6	|materials are cheaper|		
+|2|Safety|	0	|foot operated ,spring loaded can cause injury|		
+|..|Ease of Use|	0|	operatable with one press from foot|		
+|..|	Portability|	0|	less weight| 		
+|..|Use of Standard Parts|	0|	Springs and tracks are used|	
+|..|Cost|0|	materials are cheaper|		
+|3|	Safety|	8|	covered|		
+|..|Ease of Use	|-5|	Reloaded by pulling|		
+|..|Portability|	4|	less weight| 		
+|..|Use of Standard Parts|	9|	bars,and pulley are used|		
+|..|Cost|-6|	using of more materials	|	
+	
 
 
 |SL. No.|Subsystem|
@@ -56,11 +53,13 @@ PUGH chart
 
 
 					
-Sensing unit	Dispensing unit	Processing unit	Indication unit		
-Subsystem 1	Subsystem 2	Subsystem 3	Subsystem 4		
-Spatial	yes	no	no		
-Data 	yes	yes	yes		
-Material	no	no	no		
+|Sensing unit|	Dispensing unit	|Processing unit| Indication unit|
+|------------|------------------|---------------|----------------|		
+|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|		
+|Spatial|	yes|	no|	no|		
+|Data 	|       yes|	yes|	yes|		
+|Material|	no|	no|	no|
+		
 
 					
 Dispensing unit	sensing unit	Processing unit	Indication unit		
