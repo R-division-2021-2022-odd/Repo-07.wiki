@@ -22,7 +22,8 @@
 |Total	|..|	24|..|	7|5|		
 
 ## Function clustering
-![](![Function_clustering-page0001 jpg](https://user-images.githubusercontent.com/97242407/151509939-640d5846-0a2e-46d5-922e-a1056fec1ff7.jpg))
+![Function_clustering-page0001 jpg](https://user-images.githubusercontent.com/79099604/151528250-7beb3eae-3429-4153-8090-1c0650401fac.jpg)
+
 						
 Selected design
 
