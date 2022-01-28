@@ -4,7 +4,7 @@
 |Safety|	8|
 |Ease of use|	5|
 |	Portability|	4|
-|	user friendly|	3|
+|	Automation|	3|
 |	Cost|	6|	
 
 # PUGH chart
@@ -15,11 +15,11 @@
 |Safety|	8|	       +|	Datum|	      +	 | +| 
 |Ease of use|	5|	       ++|	Datum|       -	   | 0|
 |Portability	|4	|0|	Datum	  |   +	|    +|0|
-|user friendly|	3	|      +|	Datum	|    ++	   |  -|
-|Cost	|6	|0	|Datum	 |    -	|   0|  
-|Score(+)|..	|21|..	|	18|8|
-|Score (-)|..|	0|..|		11|-3|
-|Total	|..|	21|..|	7|5|		
+|Automation|	3	|      +|	Datum	|    ++	   |  -|
+|Cost	|6	|+	|Datum	 |    -	|   0|  
+|Score(+)|..	|24|..	|	18|8|
+|Score (-)|..|	0|..|		11|3|
+|Total	|..|	24|..|	7|5|		
 
 ## Function clustering
 ![](![Function_clustering-page0001 jpg](https://user-images.githubusercontent.com/97242407/151509939-640d5846-0a2e-46d5-922e-a1056fec1ff7.jpg))
@@ -30,22 +30,26 @@ Selected design
 # Justification 					
 |Design No.1|	Objective|	Score| Allocated Justification for the Score |	
 |----------|-------------|-----------|---------------------------------------|
-|1|	Safety|	-16|  |		
-|..|	Ease of Use|10|	operatable with one press from foot|		
+|1|	Safety|	8| covered and automatic |		
+|..|	Ease of Use|10|	operatable easily|		
 |..|	Portability|4|	less weight| 		
-|..||Use of Standard Parts	|-6|Track an bars are used| 		
+|..||Automation|6|sensing elements and processing| 		
 |..|	Cost |6	|materials are cheaper|		
-|2|Safety|	0	|foot operated ,spring loaded can cause injury|		
-|..|Ease of Use|	0|	operatable with one press from foot|		
+|2|Safety|	0	|covered|		
+|..|Ease of Use|	0|	operatable easily|		
 |..|	Portability|	0|	less weight| 		
-|..|Use of Standard Parts|	0|	Springs and tracks are used|	
+|..|Automation|	0|sensors|	
 |..|Cost|0|	materials are cheaper|		
 |3|	Safety|	8|	covered|		
-|..|Ease of Use	|-5|	Reloaded by pulling|		
+|..|Ease of Use	|-5|	steps are more|		
 |..|Portability|	4|	less weight| 		
-|..|Use of Standard Parts|	9|	bars,and pulley are used|		
+|..|Automation|	9|	arm are used|		
 |..|Cost|-6|	using of more materials	|	
-	
+|4|Safety|	8	|covered|		
+|..|Ease of Use|	0|	operatable easily|		
+|..|	Portability|	4|	less weight| 		
+|..|automation|	6|sensors are used|	
+|..|Cost|0|	materials are cheaper|		
 
 # List of subsystem
 |SL. No.| Subsystem|
