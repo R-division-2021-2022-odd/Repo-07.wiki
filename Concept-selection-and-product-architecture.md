@@ -54,31 +54,30 @@ PUGH chart
 
 					
 |Sensing unit|	Dispensing unit	|Processing unit| Indication unit|
-|------------|------------------|---------------|----------------|		
-|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|		
+|------------|------------------|---------------|----------------|				
 |Spatial|	yes|	no|	no|		
 |Data 	|       yes|	yes|	yes|		
 |Material|	no|	no|	no|
 		
 
 					
-Dispensing unit	sensing unit	Processing unit	Indication unit		
-Subsystem 2	Subsystem 1	Subsystem 2	Subsystem 3		
-Spatial	yes	yes	yes		
-Data 	yes	no	no		
-Material	no	yes	yes		
+|Dispensing unit| sensing unit| Processing unit| Indication unit|	
+|---------------|-------------|----------------|----------------|		
+|Spatial| yes|	yes|	yes|	
+|Data 	|yes |no|	no  |                     		
+|Material| no|	yes|	yes|		
 	
-Processing unit	sensing unit	Dispensing unit	Indication unit		
-Subsystem 3	Subsystem 1	Subsystem 3	Subsystem 4		
-Spatial	no	yes	no		
-Data 	yes	no	yes		
-Material	no	yes	yes		
+|Processing unit| sensing unit| Dispensing unit| Indication unit|
+|---------------|-------------|----------------|----------------|		
+|Spatial |no|	yes|	no	|	
+|Data 	|yes|	no|	yes	|	
+|Material |no|	yes|	yes	|	
 
-Indication unit	sensing unit	Dispensing unit	Processing unit		
-Subsystem 4	Subsystem 1 	Subsystem 2	Subsystem 3		
-Spatial	no	no	no		
-Data 	yes	yes	yes		
-Material	no	no	yes		
+|Indication unit| sensing unit|	Dispensing unit| Processing unit|		
+|---------------|-------------|--------------|----------------|		
+|Spatial |no|	no|	no|		
+|Data 	|yes|	yes|	yes|		
+|Material |no|	no|	yes|		
 						
 									
 						
