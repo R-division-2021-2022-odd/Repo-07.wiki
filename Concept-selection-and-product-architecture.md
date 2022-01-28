@@ -10,16 +10,16 @@
 # PUGH chart
 
 				
-|Design Objectives| Weights |Design 1|Design 2|Design 3|
-|-----------------|---------|--------|--------|--------|
-|Safety|	8|	       +|	Datum|	      +	 |  
-|Ease of use|	5|	       ++|	Datum|       -	   | 
+|Design Objectives| Weights |Design 1|Design 2|Design 3|Design 4|
+|-----------------|---------|--------|--------|--------|--------|
+|Safety|	8|	       +|	Datum|	      +	 | +| 
+|Ease of use|	5|	       ++|	Datum|       -	   | 0|
 |Portability	|4	|0|	Datum	  |   +	|    +|0|
-|user friendly|	3	|      +|	Datum	|    ++	   |  
-|Cost	|6	|0	|Datum	 |    -	|     
-|Score(+)|..	|21|..	|	18|	
-|Score (-)|..|	0|..|		11|
-|Total	|..|	21|..|	0|		
+|user friendly|	3	|      +|	Datum	|    ++	   |  -|
+|Cost	|6	|0	|Datum	 |    -	|   0|  
+|Score(+)|..	|21|..	|	18|8|
+|Score (-)|..|	0|..|		11|-3|
+|Total	|..|	21|..|	7|5|		
 
 ## Function clustering
 ![](![Function_clustering-page0001 jpg](https://user-images.githubusercontent.com/97242407/151509939-640d5846-0a2e-46d5-922e-a1056fec1ff7.jpg))
