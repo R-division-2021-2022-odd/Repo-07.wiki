@@ -25,7 +25,8 @@
 ![](![Function_clustering-page0001 jpg](https://user-images.githubusercontent.com/97242407/151509939-640d5846-0a2e-46d5-922e-a1056fec1ff7.jpg))
 						
 Selected design
-![](![1 jpg](https://user-images.githubusercontent.com/97282287/151514041-2a8410c9-872c-4bb9-a779-6c7ca310344c.jpeg))						
+
+![](![2 jpg](https://user-images.githubusercontent.com/97282287/151514227-aaf2c1c9-7974-4ba1-8fd0-e33c1047c398.jpeg))						
 # Justification 					
 |Design No.|	Objective|	Score| Allocated Justification for the Score |	
 |----------|-------------|-----------|---------------------------------------|
