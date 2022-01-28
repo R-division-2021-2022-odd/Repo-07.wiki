@@ -1,3 +1,4 @@
+# List of objectives
 |Objectives|	Weights	|
 |----------|------------|
 |Safety|	8|
@@ -6,7 +7,7 @@
 |	user friendly|	3|
 |	Cost|	6|	
 
-PUGH chart
+# PUGH chart
 
 				
 |Design Objectives| Weights |Design 1|Design 2|Design 3|
@@ -23,7 +24,7 @@ PUGH chart
 
 						
 						
-	Justification for the scores given					
+# Justification 					
 |Design No.|	Objective|	Score| Allocated Justification for the Score |	
 |----------|-------------|-----------|---------------------------------------|
 |1|	Safety|	-16| foot operated ,spring loaded can cause injury |		
@@ -43,15 +44,15 @@ PUGH chart
 |..|Cost|-6|	using of more materials	|	
 	
 
-
-|SL. No.|Subsystem|
+# List of subsystem
+|SL. No.| Subsystem|
 |-------|---------|
 |1|Sensing unit|
 |2|	Dispensing unit|
 |3|	Processing unit|
 |4|	Indication unit|
 
-
+# Interaction between subsystem
 					
 |Sensing unit|	Dispensing unit	|Processing unit| Indication unit|
 |------------|------------------|---------------|----------------|				
@@ -80,6 +81,9 @@ PUGH chart
 |Material |no|	no|	yes|		
 						
 									
+						
+						
+											
 						
 						
 						
