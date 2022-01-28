@@ -53,11 +53,22 @@
 |1|sensing| ![rfid](https://user-images.githubusercontent.com/97242407/151506240-93f59aa9-f660-49c9-814f-d0dbfbec8669.png)Rfid module|![](https://securitytoday.com/-/media/SEC/Security-Products/Images/2017/08/biometrics.jpg) Biometrics| ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPIsM61bXt6Gzro6ZhrYXwgWGBWQ6ka1nnj3WXuWJneXu5v0cQI_rCyPxFRmcyTwaw_g4&usqp=CAU)Proximity|					
 |2|Dispensing	|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZmyOWxhNdlLn9JoyPX9i7gVTgtqOHctC8vw&usqp=CAU)Robotic arm|![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/4576053954b032b0c4c15611779190b3/large.PNG)	Crank slider|	dispenser|	
 |3|Hold drill bits| bit container|acrylic box|plastic box|stand|
-|4|Processing|	Arduino uno|	Raspbery pi|Arduino mega|Sensor tile	|				
+|4|Processing|![](![a jpg](https://user-images.githubusercontent.com/97282287/151513179-8e16f1fd-b13f-45fb-af27-a1504b4b1a6e.jpg))	Arduino uno|	![](![rrr jpg](https://user-images.githubusercontent.com/97282287/151513495-a0f188f6-7b13-48fb-ab8b-263c2adff45f.jpg))Raspbery pi|![](![mega jpg](https://user-images.githubusercontent.com/97282287/151513800-9a79021b-9a6a-49f4-84a0-6f063a5ae743.jpg))Arduino mega|Sensor tile	|				
 |5|Alert |IR sensor|ultrasonic| Proximity|	
 |6|Displaying|	lcd screen|dot matrix|led display	|tft color screen|
 
 
 design1
 
-						
+	
+![](![2 jpg](https://user-images.githubusercontent.com/97282287/151512131-4968701b-71c2-445d-824b-819b122c7976.jpeg))
+
+design 2
+![](![3 jpg](https://user-images.githubusercontent.com/97282287/151512711-b0ab9d00-9990-4f4c-a5d9-49ac1be93ad6.jpg))
+
+design 3
+
+![](![4 jpg](https://user-images.githubusercontent.com/97282287/151512821-4b0fe97c-814b-47d3-91e7-e906fb0adfbe.jpg))
+design4
+
+![](![1 jpg](https://user-images.githubusercontent.com/97282287/151511997-62264780-928b-4479-846d-975026118df7.jpeg))
