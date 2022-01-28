@@ -1,4 +1,4 @@
-list of all indentified functions
+# list of all indentified functions
 |sl no|Functionns|
 |-----|----------|
 |1|should sense the id card|
@@ -24,7 +24,7 @@ list of all indentified functions
 
 
 
-Function tree
+## Function tree
 
 
 
@@ -43,7 +43,7 @@ Function tree
 
 
 
-Morphological chart
+## Morphological chart
 
 
 						
