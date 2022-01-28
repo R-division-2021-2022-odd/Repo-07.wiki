@@ -19,5 +19,69 @@ PUGH chart
 |Score(+)|..	|10|..	|	18|	12|
 |Score (-)|..|	22|..|		11|	14|
 |Total	|..|	-12|..|	0|	7|	-2|
+
+
+						
+						
+	Task 3 : Justification for the scores given					
+	Design No.	Objective	Score Allocated	Justification for the Score		
+	1	Safety	-16	 foot operated ,spring loaded can cause injury 		
+		Ease of Use	10	operatable with one press from foot		
+		Portability	4	less weight 		
+		Use of Standard Parts	-6	Track an bars are used 		
+		Cost	6	materials are cheaper		
+	2	Safety	0	foot operated ,spring loaded can cause injury		
+		Ease of Use	0	operatable with one press from foot		
+		Portability	0	less weight 		
+		Use of Standard Parts	0	Springs and tracks are used		
+		Cost	0	materials are cheaper		
+	3	Safety	8	covered		
+		Ease of Use	-5	Reloaded by pulling		
+		Portability	4	less weight 		
+		Use of Standard Parts	9	bars,and pulley are used		
+		Cost	-6	using of more materials		
+	4	Safety	-8	Hands are used		
+		Ease of Use	5	one press of the lever		
+		Portability	4	less weight 		
+		Use of Standard Parts	3	lever		
+		Cost	-6	using of lever and track	
+
+
+|SL. No.|Subsystem|
+|-------|---------|
+|1|Sensing unit|
+|2|	Dispensing unit|
+|3|	Processing unit|
+|4|	Indication unit|
+
+
+					
+Sensing unit	Dispensing unit	Processing unit	Indication unit		
+Subsystem 1	Subsystem 2	Subsystem 3	Subsystem 4		
+Spatial	yes	no	no		
+Data 	yes	yes	yes		
+Material	no	no	no		
+
+					
+Dispensing unit	sensing unit	Processing unit	Indication unit		
+Subsystem 2	Subsystem 1	Subsystem 2	Subsystem 3		
+Spatial	yes	yes	yes		
+Data 	yes	no	no		
+Material	no	yes	yes		
+	
+Processing unit	sensing unit	Dispensing unit	Indication unit		
+Subsystem 3	Subsystem 1	Subsystem 3	Subsystem 4		
+Spatial	no	yes	no		
+Data 	yes	no	yes		
+Material	no	yes	yes		
+
+Indication unit	sensing unit	Dispensing unit	Processing unit		
+Subsystem 4	Subsystem 1 	Subsystem 2	Subsystem 3		
+Spatial	no	no	no		
+Data 	yes	yes	yes		
+Material	no	no	yes		
+						
+									
+						
 						
 						
