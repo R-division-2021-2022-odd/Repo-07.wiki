@@ -12,14 +12,14 @@
 				
 |Design Objectives| Weights |Design 1|Design 2|Design 3|
 |-----------------|---------|--------|--------|--------|
-|Safety|	8|	       --|	Datum|	      +	 |  
+|Safety|	8|	       +|	Datum|	      +	 |  
 |Ease of use|	5|	       ++|	Datum|       -	   | 
 |Portability	|4	|0|	Datum	  |   +	|    +|0|
-|user friendly|	3	|      --|	Datum	|    ++	   |  
+|user friendly|	3	|      +|	Datum	|    ++	   |  
 |Cost	|6	|0	|Datum	 |    -	|     
-|Score(+)|..	|10|..	|	18|	
-|Score (-)|..|	22|..|		11|
-|Total	|..|	-12|..|	0|		
+|Score(+)|..	|21|..	|	18|	
+|Score (-)|..|	0|..|		11|
+|Total	|..|	21|..|	0|		
 
 ## Function clustering
 ![](![Function_clustering-page0001 jpg](https://user-images.githubusercontent.com/97242407/151509939-640d5846-0a2e-46d5-922e-a1056fec1ff7.jpg))
@@ -28,9 +28,9 @@ Selected design
 
 ![](![2 jpg](https://user-images.githubusercontent.com/97282287/151514227-aaf2c1c9-7974-4ba1-8fd0-e33c1047c398.jpeg))						
 # Justification 					
-|Design No.|	Objective|	Score| Allocated Justification for the Score |	
+|Design No.1|	Objective|	Score| Allocated Justification for the Score |	
 |----------|-------------|-----------|---------------------------------------|
-|1|	Safety|	-16| foot operated ,spring loaded can cause injury |		
+|1|	Safety|	-16|  |		
 |..|	Ease of Use|10|	operatable with one press from foot|		
 |..|	Portability|4|	less weight| 		
 |..||Use of Standard Parts	|-6|Track an bars are used| 		
