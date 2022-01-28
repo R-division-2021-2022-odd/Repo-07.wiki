@@ -15,17 +15,32 @@
 
 Automatic drill bit dispenser :- The machine is used to sense the id card of the student and provide them a nedded drill bit in the lab
 .
+# Proximity Sensors
+![x](https://5.imimg.com/data5/IG/SP/RN/SELLER-10376421/proximity-sensor-500x500.jpg)
+Fig. 02
 
-## Arduino uno
+# TIP32C PNP Transistor
+![](https://www.electronicscomp.com/image/cache/catalog/tip32-pnp-bipolar-power-transistor-c-800x800.JPG)
+Fig. 03
 
-![arduino](https://m.media-amazon.com/images/I/71z22cRPeeL._AC_SL1000_.jpg)
-             fig 1
+# DC Air Pump
+![](https://5.imimg.com/data5/ZQ/KD/LR/SELLER-39823599/dc-6v-0-45a-air-pump-motor-90-kpa-pressure-2-lpm-flow-rate-medical-supplies-500x500.jpg)
+Fig. 04
 
-These are some basic compnents in the project 
+# 1k Resistor
+![](https://m.media-amazon.com/images/I/311bGhoaiPL._SX342_.jpg)
+Fig. 05
 
-References:
+# Sources & References
+ 1. https://www.instructables.com/DIY-Automatic-Hand-Sanitizer-Dispenser/
+ 2. https://5.imimg.com/data5/IG/SP/RN/SELLER-10376421/proximity-sensor-500x500.jpg
+ 3. https://www.electronicscomp.com/image/cache/catalog/tip32-pnp-bipolar-power-transistor-c-400x400.JPG
+ 4. https://5.imimg.com/data5/ZQ/KD/LR/SELLER-39823599/dc-6v-0-45a-air-pump-motor-90-kpa-pressure-2-lpm-flow-rate-medical-supplies-500x500.jpg
+ 5. https://m.media-amazon.com/images/I/311bGhoaiPL.jpg
+ 
+ 
+ 
 
-1.https://www.google.com/imgres?imgurl=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F71z22cRPeeL._AC_SL1000_.jpg&imgrefurl=https%3A%2F%2Fwww.amazon.com%2FArduino-A000066-ARDUINO-UNO-R3%2Fdp%2FB008GRTSV6&tbnid=jVFBw2ujU5z1rM&vet=12ahUKEwjf_fnJkKX1AhWD2HMBHaY0DCEQMygAegUIARCgAg..i&docid=P5jB_QaAXE-lqM&w=928&h=684&itg=1&q=arduino%20uno&ved=2ahUKEwjf_fnJkKX1AhWD2HMBHaY0DCEQMygAegUIARCgAg
 
 
 
