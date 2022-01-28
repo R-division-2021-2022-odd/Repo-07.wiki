@@ -54,8 +54,8 @@
 |2|Dispensing	|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZmyOWxhNdlLn9JoyPX9i7gVTgtqOHctC8vw&usqp=CAU)Robotic arm|![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/4576053954b032b0c4c15611779190b3/large.PNG)	Crank slider|	dispenser|	
 |3|Hold drill bits| bit container|acrylic box|plastic box|stand|
 |4|Processing|![](![a jpg](https://user-images.githubusercontent.com/97282287/151513179-8e16f1fd-b13f-45fb-af27-a1504b4b1a6e.jpg))	Arduino uno|	![](![rrr jpg](https://user-images.githubusercontent.com/97282287/151513495-a0f188f6-7b13-48fb-ab8b-263c2adff45f.jpg))Raspbery pi|![](![mega jpg](https://user-images.githubusercontent.com/97282287/151513800-9a79021b-9a6a-49f4-84a0-6f063a5ae743.jpg))Arduino mega|Sensor tile	|				
-|5|Alert |IR sensor|ultrasonic| Proximity|	
-|6|Displaying|	lcd screen|dot matrix|led display	|tft color screen|
+|5|Alert |![](![ir jpg](https://user-images.githubusercontent.com/97282287/151514547-8e7afb91-db31-4b18-9226-1b704e9a489c.jpg))IR sensor|![](![hc jpg](https://user-images.githubusercontent.com/97282287/151514738-cbdae9a9-9d94-48dd-bf24-5de8cfe961c6.jpg))ultrasonic| ![](![pp jpg](https://user-images.githubusercontent.com/97282287/151514949-f1ef87fb-cf60-4171-bd4b-ada941b8ce99.jpg))Proximity|	
+|6|Displaying|	![](![lll jpg](https://user-images.githubusercontent.com/97282287/151515145-d7925a73-6eaa-487e-a705-1d6d1874fb04.jpg))lcd screen|![](![dd jpg](https://user-images.githubusercontent.com/97282287/151515294-7da90991-3161-461a-8ba4-4da2af3b91d7.jpg))dot matrix|led display	|![](![ssss jpg](https://user-images.githubusercontent.com/97282287/151515448-eef77494-3407-4d86-aac8-ebe2e17699a1.jpg))tft color screen|
 
 
 design1
