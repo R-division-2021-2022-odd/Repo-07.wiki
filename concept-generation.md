@@ -47,11 +47,12 @@ Morphological chart
 
 
 						
-	|slno| Subfunctions | Means 1|Means 2| Means 3| Means 4|
-        |----|--------------|--------|-------|--------|--------|
-	|1|sensing| Rfid module| Biometrics| Proximity|					
-	|2|	Dispensing	|Robotic arm|	Crank slider|	coveyer belt|	
-	|3|	Hold drill bits|	 bit container	|acrylic box	|plastic box	stand|
-	|4|	Processing|	Arduino uno|	Raspbery pi|	Arduino mega|	Sensor tile	|				
-	|5|	Alert 	|IR sensor	|ultrasonic| 	Proximity|	
-	|6|	Displaying|	lcd screen|	dot matrix|	led display	|tft color screen|					
+|slno|subfunctions| mean1| mean2|mean3| mean4|
+|----|------------|------|------|-----|------|
+|1|sensing| Rfid module| Biometrics| Proximity|					
+|2|Dispensing	|Robotic arm|	Crank slider|	coveyer belt|	
+|3|Hold drill bits| bit container|acrylic box|plastic box|stand|
+|4|Processing|	Arduino uno|	Raspbery pi|Arduino mega|Sensor tile	|				
+|5|Alert |IR sensor|ultrasonic| Proximity|	
+|6|Displaying|	lcd screen|dot matrix|led display	|tft color screen|
+						
