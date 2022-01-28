@@ -56,4 +56,8 @@
 |4|Processing|	Arduino uno|	Raspbery pi|Arduino mega|Sensor tile	|				
 |5|Alert |IR sensor|ultrasonic| Proximity|	
 |6|Displaying|	lcd screen|dot matrix|led display	|tft color screen|
+
+
+design1
+
 						
